@@ -12,7 +12,6 @@ class Usuario(AbstractUser):
     
     nome_completo = models.CharField(max_length=255, blank=False, verbose_name="Nome Completo")
     email = models.EmailField(blank=False, verbose_name="E-mail", unique=True)
-    senha = models.CharField(blank=False, verbose_name="Senha")
     cpf = models.CharField(max_length=11, blank=False, verbose_name="CPF", unique=True)
     data_de_nascimento = models.DateField(blank=False, verbose_name="Data de Nascimento")
     telefone = models.CharField(max_length=15, blank=False, verbose_name="Telefone")
