@@ -18,7 +18,7 @@ class Usuario(AbstractUser):
     perfil = models.CharField(max_length=20, choices=Perfil.choices, default=Perfil.MORADOR, verbose_name="Perfil")
     aceitou_termos = models.BooleanField(default=False, blank=False, verbose_name="Aceitou os Termos")
 
-    USERNAME_FIELD = "email"
+    USERNAME_FIELD = "cpf"
     REQUIRED_FIELDS = ["username", "nome_completo", "cpf", "data_nascimento"]
     
     class Meta:
