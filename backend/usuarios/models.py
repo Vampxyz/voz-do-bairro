@@ -19,7 +19,7 @@ class Usuario(AbstractUser):
     aceitou_termos = models.BooleanField(default=False, blank=False, verbose_name="Aceitou os Termos")
 
     USERNAME_FIELD = "cpf"
-    REQUIRED_FIELDS = ["username", "nome_completo", "cpf", "data_nascimento"]
+    REQUIRED_FIELDS = ["username", "nome_completo", "cpf", "data_de_nascimento"]
     
     class Meta:
         verbose_name = "Usuario"
