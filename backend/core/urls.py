@@ -6,7 +6,6 @@ from rest_framework_simplejwt.views import (
     TokenRefreshView,
 )
 
-
 urlpatterns = [
     path("admin/", admin.site.urls),
 
@@ -22,6 +21,9 @@ urlpatterns = [
         name="token_refresh",
     ),
 
-    # Módulo Empresas e Parcerias
+    # Gestão Urbana
+    path("api/", include("ocorrencias.urls")),
+
+    # Empresas e Parcerias
     path("api/", include("parcerias.urls")),
 ]
